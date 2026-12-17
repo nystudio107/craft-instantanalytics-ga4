@@ -220,6 +220,7 @@ class Commerce extends Component
         $eventItem = $this->getNewItemParameter();
 
         $product = null;
+        /** @var Variant|Product $purchasable */
         $purchasable = $lineItem->purchasable;
 
         /** @phpstan-ignore-next-line */
