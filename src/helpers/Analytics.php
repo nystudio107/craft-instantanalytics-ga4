@@ -300,7 +300,6 @@ class Analytics
             $parts = explode(".", $_COOKIE[$cookieName], 5);
             if ($parts !== false && count($parts) >= 3) {
                 $version = $parts[0]; // GS1 or GS2
-
                 if ($version === 'GS2') {
                     // GS2 format: GS2.1.s<session_id>$o<session_number>$g...$t...$j...$l...$h...
                     $sessionId = null;
